@@ -1,0 +1,13 @@
+# Python packages for the History chapter scripts (Volume 1).
+# Tested with Python 3.10 on Linux. Install everything, or only the lines
+# for the script you want (see README.md).
+ollama>=0.6
+chromadb>=1.0
+pypdf>=5.0
+ddgs>=9.0
+crewai>=1.15
+mcp>=1.0
+gradio>=5.0
+streamlit>=1.40
+gymnasium[mujoco]>=1.0
+stable-baselines3>=2.3
