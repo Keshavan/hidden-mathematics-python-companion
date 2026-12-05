@@ -1,5 +1,7 @@
 # The Hidden Mathematics: Python Companion
 
+Companion code for the book *The Hidden Mathematics of Machine Learning and Large Language Models* (two volumes).
+
 **Keshavan Thiagaraja** · English and Tamil reader guidance · Reader-guide edition 1.0.0
 
 ## Download the complete source code
@@ -14,7 +16,7 @@ The archive contains all **315 files**, including the Python source for both vol
 4. Read `START_HERE_EN.md` for the English beginner guide or `START_HERE_TA.md` for the Tamil guide.
 5. Use `CHAPTER_INDEX_EN.md` or `CHAPTER_INDEX_TA.md` to find your book chapter, then follow its source and run instructions.
 
-The individual source folders are currently supplied **inside the ZIP**. Extract it before following chapter links or running Python. Downloading this repository using **Code → Download ZIP** adds an outer ZIP; extract that first, then extract the named companion ZIP inside it. Opening a Python file on GitHub does not run it.
+The source folders are also in this repository, ready to browse and download without the ZIP: `releases/volume-01-1.2.0` (Volume 1, with the History chapter scripts in `releases/volume-01-1.2.0/history-chapter`) and `releases/volume-02-0.2.0` (Volume 2). Use **Code → Download ZIP** to get everything at once. The ZIP above holds the same source plus the reader guides; if you download the repository as a ZIP, extract that first, then extract the named companion ZIP inside it. Opening a Python file on GitHub does not run it.
 
 ## தமிழில் தொடங்க
 
