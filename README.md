@@ -18,9 +18,20 @@
 
 ---
 
+<table>
+<tr>
+<td width="240" valign="top"><img src="assets/2-vol1-cover.jpg" alt="Book cover: The Hidden Mathematics of Machine Learning and Large Language Models, Volume 1 of 2" width="220"/></td>
+<td valign="top">
+
+**The book.** *The Hidden Mathematics of Machine Learning and Large Language Models* by Keshavan Thiagaraja, in two volumes. The cover shown is Volume 1.
+
 This repository holds the code for every hands-on example in the book. Each chapter of the book points to a folder here, so you can read the mathematics, then run it in Python and change it yourself. The examples are offline and synthetic. They need no API key, paid API, GPU or model download once their dependencies are installed.
 
 **Author:** Keshavan Thiagaraja | **Reader-guide edition:** 1.0.0 | **Guides:** English and Tamil
+
+</td>
+</tr>
+</table>
 
 ## Quick start
 
