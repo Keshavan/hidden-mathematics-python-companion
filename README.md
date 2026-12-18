@@ -35,7 +35,7 @@ This repository holds the code for every hands-on example in the book. Each chap
 
 ## Quick start
 
-1. Download the full companion: [`Hidden_Mathematics_Reader_Companion_1.0.0.zip`](Hidden_Mathematics_Reader_Companion_1.0.0.zip) (select **Download raw file**). It holds all **315 files**.
+1. Download the full companion: [`Hidden_Mathematics_Reader_Companion_1.0.0.zip`](Hidden_Mathematics_Reader_Companion_1.0.0.zip) (select **Download raw file**). It holds all **319 files**.
 2. Extract the whole ZIP and keep the folder structure intact.
 3. Open the extracted `Hidden_Mathematics_Reader_Companion_1.0.0` folder.
 4. Read `START_HERE_EN.md` (English) or `START_HERE_TA.md` (Tamil).
@@ -100,4 +100,15 @@ If this companion helps your study or teaching, please cite the book:
 ```text
 Thiagaraja, K. The Hidden Mathematics of Machine Learning and Large Language Models
 (Volumes 1 and 2), with Python companion code.
+```
+
+### Volume 1 worked examples
+
+From `releases/volume-01-1.2.0`, run each example with Python 3.12 and NumPy. For the additional autograd check, install PyTorch with `python -m pip install torch`. Without PyTorch, the gradient example still checks finite differences.
+
+```sh
+python V1C01/tensor_contraction.py
+python V1C01/batched_scoring.py
+python V1C02/linear_layer_gradient.py
+python V1C02/covariant_polar.py
 ```
