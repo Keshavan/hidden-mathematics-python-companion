@@ -33,6 +33,11 @@ This repository holds the code for every hands-on example in the book. Each chap
 </tr>
 </table>
 
+
+## Smart AI Volume 1 working edition (V16, 29 December 2026)
+
+New optional teaching extension: [Volume 1 Smart AI 1.3.0](releases/volume-01-1.3.0-smart-ai/README.md). It contains 13 printed examples, complete original mathematical labs, four mini-projects, results and 17 newly verified tests. The earlier Volume 1 and Volume 2 releases and their verification records below remain unchanged. The new fraud run uses a labelled synthetic fixture because the public-data download failed checksum validation; the retail and PCA projects use public educational datasets. See the extension's provenance and scopes.
+
 ## Quick start
 
 1. Download the full companion: [`Hidden_Mathematics_Reader_Companion_1.0.0.zip`](Hidden_Mathematics_Reader_Companion_1.0.0.zip) (select **Download raw file**). It holds all **319 files**.

@@ -1,0 +1,110 @@
+{
+  "V1C01-SMART01": {
+    "dot": 24.0,
+    "norm_a": 5.0,
+    "cosine": 0.96
+  },
+  "V1C02-SMART01": {
+    "loss_before": 1.0,
+    "gradient": -4.0,
+    "finite_difference": -4.000000000004,
+    "weight_after": 1.4,
+    "loss_after": 0.04000000000000007
+  },
+  "V1C03-SMART01": {
+    "prevalence": 0.01,
+    "sensitivity": 0.9,
+    "precision": 0.15254237288135594,
+    "specificity": 0.9494949494949495
+  },
+  "V1C04-SMART01": {
+    "n": 5,
+    "mean": 50.0,
+    "sample_sd": 1.5811388300841898,
+    "ci95": [
+      48.03675683852244,
+      51.96324316147756
+    ]
+  },
+  "V1C05-SMART01": {
+    "costs": {
+      "store_a": 19,
+      "store_b": 18,
+      "split": 19
+    },
+    "least_cost": "store_b"
+  },
+  "V1C06-SMART01": {
+    "entropy_bits": 1.5,
+    "cross_entropy_bits": 1.75,
+    "kl_bits": 0.25,
+    "original_tone_peak_hz": 440.0
+  },
+  "V1C07-SMART01": {
+    "degree_1_train_mse": 0.022913350362950998,
+    "degree_12_train_mse": 0.0006807432959959747,
+    "degree_1_clean_grid_mse": 0.002098654896379335,
+    "degree_12_clean_grid_mse": 0.5621082349451753
+  },
+  "V1C08-SMART01": {
+    "confusion_matrix": [
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "auc": 0.7333333333333333
+  },
+  "V1C09-SMART01": {
+    "supervised_label_count": 3,
+    "unlabelled_record_count": 3,
+    "toy_value_estimates": [
+      1.0,
+      0.0,
+      0.5
+    ]
+  },
+  "V1C10-SMART01": {
+    "slope": 0.8,
+    "intercept": 1.4999999999999993,
+    "prediction_at_5": 5.499999999999999,
+    "in_sample_mse": 0.44999999999999996
+  },
+  "V1C11-SMART01": {
+    "query": [
+      4.0,
+      4.5
+    ],
+    "prediction": 1,
+    "neighbours": [
+      4,
+      3,
+      5
+    ]
+  },
+  "V1C12-SMART01": {
+    "parent_gini": 0.5,
+    "weighted_child_gini": 0.0,
+    "gain": 0.5
+  },
+  "V1C13-SMART01": {
+    "centers": [
+      [
+        1.333333333333333,
+        1.333333333333333
+      ],
+      [
+        8.333333333333332,
+        8.333333333333332
+      ]
+    ],
+    "inertia": 2.666666666666667,
+    "first_component_variance_ratio": 0.9866369710467706
+  }
+}

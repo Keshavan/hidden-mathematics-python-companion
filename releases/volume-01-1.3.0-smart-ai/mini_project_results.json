@@ -1,0 +1,64 @@
+{
+  "project_01_demand": {
+    "source": "UCI Online Retail (positive purchases; cancellations excluded)",
+    "target": "positive recorded units on next observed sales date (sales proxy)",
+    "train_days": 241,
+    "test_days": 61,
+    "train_end": "2011-09-28",
+    "test_start": "2011-09-29",
+    "baseline_MAE": 9453.409836065573,
+    "regression_MAE": 9771.295304664918,
+    "baseline_RMSE": 12008.587959743028,
+    "regression_RMSE": 11834.897675080752
+  },
+  "project_02_fraud": {
+    "source": "SYNTHETIC fraud fixture",
+    "n_train": 8400,
+    "n_test": 3600,
+    "positive_test": 42,
+    "no_skill_average_precision": 0.011666666666666667,
+    "models": {
+      "logistic": {
+        "average_precision": 0.3895280723471757,
+        "ROC_AUC": 0.9280494659921305,
+        "precision_at_0_5": 0.07234042553191489,
+        "recall_at_0_5": 0.8095238095238095
+      },
+      "tree": {
+        "average_precision": 0.2305677064657053,
+        "ROC_AUC": 0.7798823576648196,
+        "precision_at_0_5": 0.06521739130434782,
+        "recall_at_0_5": 0.6428571428571429
+      }
+    },
+    "limitations": "Temporal split by available Time for real data; upstream PCA and dependence across transactions are not independently verified; no accusation or automatic action."
+  },
+  "project_03_segment": {
+    "source": "UCI Online Retail (positive purchases; cancellations excluded)",
+    "customers": 4338,
+    "features": [
+      "recency_days",
+      "invoice_count",
+      "purchase_value"
+    ],
+    "k": 3,
+    "cluster_sizes": [
+      1696,
+      1867,
+      775
+    ],
+    "silhouette": 0.3332182539341416,
+    "limitations": "Exploratory snapshot, not proof of stable or causal customer segments; no individual identities republished."
+  },
+  "project_04_pca": {
+    "source": "UCI handwritten digits via sklearn load_digits; non-clinical benchmark",
+    "train_images": 1347,
+    "test_images": 450,
+    "original_features": 64,
+    "components": 16,
+    "explained_variance_training": 0.741413855356541,
+    "raw_accuracy": 0.9711111111111111,
+    "pca_accuracy": 0.94,
+    "limitations": "Illustrates dimension reduction; not a replication of the prostate MRI study and not medical evidence."
+  }
+}

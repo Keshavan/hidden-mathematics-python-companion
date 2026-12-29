@@ -1,0 +1,6 @@
+# Data provenance and rights
+- Chapter teaching inputs: original small synthetic arrays and an original single-frequency 440 Hz signal; no protected music, private information or production data.
+- Retail: Chen, D. (2015). Online Retail [Dataset], UCI Machine Learning Repository, DOI 10.24432/C5BW33. CC BY 4.0; source data are not redistributed in this repository. Public acquisition instructions are in README.
+- Fraud: OpenML dataset 1597, creditcard, https://www.openml.org/search?id=1597&type=data. Original attribution: Dal Pozzolo, Caelen, Johnson and Bontempi, Calibrating Probability with Undersampling for Unbalanced Classification, IEEE CIDM 2015. Dataset checksum validation failed during the attempted download; recorded experiment uses original synthetic data instead. No data are republished.
+- PCA: scikit-learn load_digits, documented at https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html, derived from UCI Optical Recognition of Handwritten Digits. Non-clinical educational data; acquired through the installed library.
+- MRI research background only: Samta N, Sureka CS, Sarasanandarajah S, Jeevanram RK. J Med Phys. 2026;51:314–325. DOI 10.4103/jmp.jmp_32_26. Study's reported AUCs are not reproduced. No original paper figures, patient images or raw data are redistributed.
